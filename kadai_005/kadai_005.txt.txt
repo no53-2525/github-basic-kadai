@@ -1,0 +1,33 @@
+PS C:\Users\noeno\OneDrive\デスクトップ> mkdir git_challenge
+
+
+    ディレクトリ: C:\Users\noeno\OneDrive\デスクトップ
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        2026/04/11     18:38                git_challenge
+
+
+PS C:\Users\noeno\OneDrive\デスクトップ> cd git_challenge
+PS C:\Users\noeno\OneDrive\デスクトップ\git_challenge> echo hello_world.txt
+hello_world.txt
+PS C:\Users\noeno\OneDrive\デスクトップ\git_challenge> echo "Hello,world!" >> hello_world.txt
+PS C:\Users\noeno\OneDrive\デスクトップ\git_challenge> git add hello_world.txt
+PS C:\Users\noeno\OneDrive\デスクトップ\git_challenge> git commit -m "1回目のコミット"
+[main c78fdcf] 1回目のコミット
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+PS C:\Users\noeno\OneDrive\デスクトップ\git_challenge> echo "こんにちは、世界！" >> hello_world.txt
+PS C:\Users\noeno\OneDrive\デスクトップ\git_challenge> git add hello_world.txt
+PS C:\Users\noeno\OneDrive\デスクトップ\git_challenge> git commit -m "２回目のコミット"
+[main b811659] ２回目のコミット
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+PS C:\Users\noeno\OneDrive\デスクトップ\git_challenge> git log --oneline
+b811659 (HEAD -> main) ２回目のコミット
+c78fdcf 1回目のコミット
+961fcb2 2回目のコミット
+f67267d 1回目のコミット
+70e979c 2回目コミット
+4193113 こんにちは、世界！！
+1f83d54 first commit3
+7046d25 (origin/main) first commit
